@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calcstylesheet.css">
+
+</head>
+
+<body>
+
+    <div id="calculator">
+        <!-- dssplay-->
+        <div class="display">
+            <input type="text" id="display" placeholder="0." maxlength="12"></input>
+        </div>
+        <div id="txt"><label for="txt">Large Display 112 STEPS</label></div>
+        <!-- buttons -->
+        <button class="btn_number" value="7">7</button>
+        <button class="btn_number" value="8">8</button>
+        <button class="btn_number" value="9">9</button>
+        <button id="btn_clear">CLR</button>
+        <button id="btn_del">DEL</button>
+        <button class="btn_number" value="4">4</button>
+        <button class="btn_number" value="5">5</button>
+        <button class="btn_number" value="6">6</button>
+        <button class="btn_number" value="/">/</button>
+
+        <button class="btn_number" value="*">x</button>
+        <button class="btn_number" value="1">1</button>
+        <button class="btn_number" value="2">2</button>
+        <button class="btn_number" value="3">3</button>
+        <button class="btn_number" value="+">+</button>
+
+        <button class="btn_number" value="-">-</button>
+        <button class="btn_number" value="0">0</button>
+        <button class="btn_number" value="00">00</button>
+        <button class="btn_number" value=".">.</button>
+        <button id="btn_submit">=</button>
+
+
+        <div id="bottom">city star ct-512</div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.7.0/math.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="calcjs.js"></script>
+</body>
+
+</html>
